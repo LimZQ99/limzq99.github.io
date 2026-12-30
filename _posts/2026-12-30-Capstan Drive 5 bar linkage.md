@@ -31,8 +31,4 @@ My next step is to build a physical prototype to test the linkage motion. I will
 
 ![Front view of the five-bar leg with twin capstan drives](/assets/post/Capstan_5bar/full.png){: .align-center }
 
-<<<<<<< HEAD
 ![ Rear side five-bar leg mechanism CAD](/assets/images/Capstan_5bar/rear.png){: .align-center }
-=======
-![Rear view of the five-bar leg showing the mounting plate and linkage](/assets/post/Capstan_5bar/rear.png){: .align-center }
->>>>>>> 889fccc52a7c0ea1ffeaae4fea315c107469a019
