@@ -27,8 +27,8 @@ The CAD model also provides a starting point for checking:
 
 The initial CAD design for one leg is now complete.
 
-The next steps is to prepare the design for physical prototyping for validating the linkage motion. I will continue refining the mechanism as I investigate cable tension, joint loads, manufacturing requirements, and overall leg kinematics.
+My next step is to build a physical prototype to test the linkage motion. I will continue refining the mechanism as I investigate cable tension, joint loads, manufacturing requirements, and overall leg kinematics.
 
-![Five-bar leg mechanism CAD](/assets/images/Capstan_5bar/full.png){: .align-center }
+![Front view of the five-bar leg with twin capstan drives](/assets/post/Capstan_5bar/full.png){: .align-center }
 
-![Five-bar leg mechanism CAD](/assets/images/Capstan_5bar/rear.png){: .align-center }
+![Rear view of the five-bar leg showing the mounting plate and linkage](/assets/post/Capstan_5bar/rear.png){: .align-center }

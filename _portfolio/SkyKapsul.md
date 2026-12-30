@@ -3,6 +3,8 @@ title: "Sky Kapsul"
 excerpt: "Mechanical and electrical design and development of the Sky Kapsul"
 layout: single
 author_profile: true
+header:
+  teaser: /assets/images/projects/SkyKapsul/isoview.png
 
 cad_gallery:
   - url: /assets/images/projects/SkyKapsul/isoview.png

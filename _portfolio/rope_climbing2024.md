@@ -1,28 +1,28 @@
 ---
-title: "U-Rock2024 - Rope Climbing"
+title: "U-Rock 2024 - Rope Climbing"
 excerpt: "Mechanical and electrical design and development of the rope climbing robot"
 layout: single
 author_profile: true
+header:
+  teaser: /assets/images/projects/rope2024/isoview.png
 
 cad_gallery:
   - url: /assets/images/projects/rope2024/isoview.png
-    image_path: /assets/images/projects/rope204/isoview.png
-    alt: "Full Rope Climbing Robot"
+    image_path: /assets/images/projects/rope2024/isoview.png
+    alt: "CAD model of the rope-climbing robot in its folded position"
     title: "Isometric View"
 
-  - url: /assets/images/projects/rope2024/Electronincs.png
+  - url: /assets/images/projects/rope2024/Electronics.png
     image_path: /assets/images/projects/rope2024/Electronics.png
-    alt: "Electronics"
+    alt: "Raspberry Pi and wiring mounted inside the robot"
     title: "Electronics"
 ---
 
 ## Project Overview
 
-The U-Rock 2024 Rope Climbing robot is a robotics project developed for the U-Rock 2024 competition under the UTAR Robotic Society.
+I worked with the UTAR Robotic Society to build a rope-climbing robot for U-Rock 2024. The challenge was to climb a rope set at 120 degrees, move onto a horizontal section and drop a dart onto a target without human assistance.
 
-The project focuses on the development of an that capable of clibing up a 120 degrees slope of rope and transition into horizintal rope and drop a dart on to a target without human assist.
-
-The robot consists of a pairs of grippers, a motor powered flexy body and a dropping mechanism. everything is powered by Raspberry Pi5. 
+The robot used two grippers, a motor-driven folding body and a dart release mechanism. A Raspberry Pi 5 controlled the robot.
 
 ## Project Information
 
@@ -32,17 +32,17 @@ The robot consists of a pairs of grippers, a motor powered flexy body and a drop
 | Organisation | UTAR Robotic Society |
 | Role | Mechanical and Electrical Design |
 | Robot | Rope Climbing Robot |
-| Technologies | Custome Gripper |
+| Technologies | Custom gripper |
 | Category | Robotics and Mechatronics |
-| Competition Category | U-ROOCK 2024 - Rope Climbing |
+| Competition Category | U-Rock 2024 - Rope Climbing |
 
 
 ## Design Objectives
 
-- Develop a prototype of robot thaty able to complete the mission.
-- Design gripper that able to hold and support the robot on the way climb up.
-- Design a small compute unit to crntrol the actuaors used in the robot.
-- Control the robot within 300mm x 300mm and 3kg limit.
+- Build a prototype that could complete the course and release the dart.
+- Design grippers that could support the robot throughout the climb.
+- Build a compact controller for the actuators.
+- Keep the robot within a 300 mm × 300 mm footprint and a 3 kg weight limit.
 
 ## My Contributions
 
@@ -50,13 +50,13 @@ As part of the development team, I was responsible for the mechanical and electr
 
 ### Mechanical Development
 
-- Designed a robot within 300mm x 300mm and 3kg
-- Designed gripper that able to hold and pull the robot up the slope.
+- Designed the robot to fit within the size and weight limits.
+- Designed grippers to hold the rope and pull the robot up the incline.
 
 ### Electrical Development
 
-- Design a controller around Raspberry Pi5 to controll all motor and read sensors.
-- Design Power system for the robot
+- Designed a Raspberry Pi 5 controller to drive the motors and read the sensors.
+- Designed the robot's power system.
 - Performed cable routing, wiring and electrical component installation.
 - Conducted power system testing and verification.
 
@@ -64,7 +64,7 @@ As part of the development team, I was responsible for the mechanical and electr
 
 ### Overall Mechanical Assembly
 
-{% include gallery id="cad_gallery" caption="CAD models of the Rope Climbing mechanical assembly and its subsystems." %}
+{% include gallery id="cad_gallery" caption="The folded robot in CAD and the electronics inside the prototype." %}
 
 The mechanical assembly was designed with consideration
 of structural rigidity, compactness, component
@@ -78,55 +78,46 @@ The design had to accommodate the size limit, electronics and sensors while keep
 
 ### Internal Component Arrangement
 
-![Internal CAD Assembly](/assets/images/projects/rope2024/full_CAD.png)
+![CAD model of the fully extended rope-climbing robot](/assets/images/projects/rope2024/full_CAD.png)
 
-*Figure 2: Isometric view of the full robot in full extend position*
+*Figure 2: The robot fully extended.*
 
 
-### Custom gripper
+### Custom Gripper
 
 We designed a custom gripper that is simple and reliable.
 
 
 ![Gripper CAD](/assets/images/projects/rope2024/gripper.png)
 
-*Figure 3: Isometric view of the Gripper.*
+*Figure 3: Isometric view of the gripper.*
 
 ![Gripper-Open CAD](/assets/images/projects/rope2024/grip_open.png)
 
-*Figure 4: Isometric view of the Gripeer (Open).*
+*Figure 4: The gripper in its open position.*
 
-![Actual Gripper](/assets/images/projects/repe2024/act_gripper.png)
+![Assembled red gripper with its servo mounted in the frame](/assets/images/projects/rope2024/act_gripper.png)
 
-*Figure 5: Actual Gripper.*
+*Figure 5: The assembled gripper.*
 
 
 ## Electrical Design
 
 ### Electrical Component Integration
 
-![Actual Power Distribution System and Electronics ](/assets/images/projects/rope2024/Electronics.png)
+![Raspberry Pi and power distribution wiring on the prototype](/assets/images/projects/rope2024/Electronics.png)
 
-*Figure 6: Implemented Electronics CAD.*
+*Figure 6: Electronics installed on the prototype.*
 
 
 
 ## Engineering Challenges
 
-### Weight Issue
+### Reaching the Horizontal Rope
 
-**Problem:**
+This was our team's first rope-climbing robot. During testing, we found that the robot was too short to make the transition. While the rear gripper held the inclined rope, the front gripper could not reach far enough along the horizontal section.
 
-This is the first clibing robot we ttried to build in the team, we have no idea what will be the major constraint in this competition. The main target is getting the robot up and ready for the game. Turns out, the major issue we face is the length of the robot was not sufficient enough for the transition motion to be completed.
-
-**Solution:**
-
-The body length is extended in the newer version of robot, but did not implimented in this robot due to time constraint. Thus, this robot serves as the path findings robot. 
-
-**Outcome:**
-
-The robot able to climb up the slope within the time limit, but can not completed the transition from the slope to the horizontal.
-
+The robot climbed the incline within the time limit. We ran out of time to extend the body for the 2024 competition, so we used what we learned to design [longer folding arms for the 2025 robot]({{ '/portfolio/rope2025/' | relative_url }}).
 
 ## Final Results
 
@@ -134,7 +125,7 @@ The robot able to climb up the slope within the time limit, but can not complete
 
 ![Completed Rope Climbing Robot](/assets/images/projects/rope2024/full.png)
 
-*Figure 10: Completed Sky Kapsul container.*
+*Figure 7: The 2024 prototype on the inclined rope.*
 
 
 ## Lessons Learned
@@ -158,4 +149,4 @@ The robot able to climb up the slope within the time limit, but can not complete
 ### Future Improvements
 
 - Increase the length of the robot.
-- Futher reduced the weight of the robot.
+- Reduce the weight of the robot further.

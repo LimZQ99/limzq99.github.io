@@ -3,18 +3,23 @@ title: "RoboCup Malaysia Open 2025"
 excerpt: "Mechanical and electrical design and development of the MAR MK3 autonomous service robot."
 layout: single
 author_profile: true
+header:
+  teaser: /assets/images/projects/robocup_malaysia_open_2025/isoview.png
 
 cad_gallery:
   - url: /assets/images/projects/robocup_malaysia_open_2025/isoview.png
     image_path: /assets/images/projects/robocup_malaysia_open_2025/isoview.png
+    alt: "MAR MK3 with its arm extended above the mobile base"
     title: "Isometric View"
 
   - url: /assets/images/projects/robocup_malaysia_open_2025/isoview(inner_component).png
     image_path: /assets/images/projects/robocup_malaysia_open_2025/isoview(inner_component).png
+    alt: "Internal component layout of the MAR MK3"
     title: "Internal View"
 
   - url: /assets/images/projects/robocup_malaysia_open_2025/isoview(swerve).png
     image_path: /assets/images/projects/robocup_malaysia_open_2025/isoview(swerve).png
+    alt: "CAD model of the swerve drive module"
     title: "Swerve Drive Mechanism"
 ---
 
@@ -76,7 +81,7 @@ As part of the development team, I was responsible for the mechanical and electr
 
 ### Overall Mechanical Assembly
 
-{% include gallery id="cad_gallery" layout="half" caption="CAD models of the MAR MK3 mechanical assembly and its subsystems." %}
+{% include gallery id="cad_gallery" caption="CAD models of the MAR MK3 mechanical assembly and its subsystems." %}
 
 The mechanical assembly was designed with consideration of structural rigidity, compactness, component accessibility and ease of assembly.
 
@@ -114,9 +119,9 @@ This configuration provides greater manoeuvrability within confined domestic env
 
 The MAR MK3 is equipped with a custom 5-DOF robotic arm designed to perform object manipulation tasks within a domestic environment.
 
-![Manipulator CAD Assembly](/assets/images/projects/robocup_malaysia_open_2025/act(arm).jpg)
+![Assembled robotic arm mounted on the MAR MK3](/assets/images/projects/robocup_malaysia_open_2025/act(arm).jpg)
 
-*Figure 6: Isometric view of the manipulator mechanical assembly.*
+*Figure 6: The assembled five-axis robotic arm.*
 
 
 
