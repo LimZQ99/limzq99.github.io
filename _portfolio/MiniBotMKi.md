@@ -55,15 +55,15 @@ The challenge requires ROS, LiDAR and simultaneous localisation and mapping (SLA
 The robot must stop at each marked point for at least three seconds. After the third room, it must ask for the next instruction over its speaker. A final voice command sends it back to the start, where it must pause for at least three seconds before announcing that the mission is complete.
 
 
-## Prototype and Testing
+<!-- ## Prototype and Testing -->
 
 <!-- Add a photo or video and one test run. Which rooms did it reach, how accurately did it stop, and did it return to the start? -->
 
-## Final Results
+<!-- ## Final Results -->
 <!-- 
 Add the trial time, score or placing if applicable. -->
 
-## Lessons Learned
+<!-- ## Lessons Learned -->
 
 <!-- Describe one issue you encountered during testing, what you changed and how it affected the next run.
 {% endcomment %} -->
